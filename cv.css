@@ -1,0 +1,39 @@
+header{
+    background: #6090b1;;
+}
+h2{
+text-decoration:underline ;
+color: rgb(127, 146, 255)
+}
+p{
+
+    list-style: ;
+    font-weight: bold;
+    background: #1ea48b;
+    
+}
+ul{
+    
+    list-style: ;
+    font-weight: bold;
+}
+body {
+            background-color: #c4ccd4;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 50px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(155, 4, 243, 0.1);
+            font-weight: bold;
+        }
+
+        .btn-retour {
+            background-color: #114cc1;
+            color:blanchedalmond;
+          
+        }
+
